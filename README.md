@@ -1,2 +1,2 @@
-# PS-Games
+# PJ Games
 Complete Offline-Online Games App

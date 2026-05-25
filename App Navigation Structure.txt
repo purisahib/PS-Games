@@ -1,0 +1,78 @@
+--> APK successfully build hua!
+    File: ps-games\android\app\build\outputs\apk\debug\app-debug.apk
+    Size: 4.5 MB
+    Android support: Android 7.0+ (API 24+)
+    
+--> APK install karne ke liye:
+    File apne phone mein copy karo (USB ya WhatsApp)
+    Phone mein Settings → Security → "Unknown sources" ON karo
+    File tap karo → Install
+
+--> Agle baar APK build karne ke liye:
+    d:\PS-Games\build-apk.bat double-click karo — ek command se web build + sync + APK sab ho jaayega.
+    Release/signed APK (Play Store ke liye) baad mein ban sakti hai — abhi debug APK testing ke liye bilkul theek hai.
+
+---> Screen Layout
+    PS Games
+    ├── Splash
+    ├── Login
+    ├── Dashboard
+    ├── Games
+    │     ├── Ludo
+    │     ├── Chess
+    │     ├── Carrom
+    │     ├── Teen Patti
+    │     └── etc
+    ├── Rewards
+    ├── Tournaments
+    ├── Profile
+    ├── Settings
+    └── Ads System
+
+---> Aap ek “All-in-One Offline Board & Card Games App” banana chahte ho jisme multiple games ek hi application ke andar ho — jaise:
+    Ludo
+    Snake & Ladder
+    Carrom
+    Poker
+    Teen Patti
+    Rummy
+    Chess
+    Monopoly
+    Carcassonne
+    Ticket to Ride
+    Splendor
+    Checkers
+    Star Realms
+    Sholo Guti
+    Mahjong! Tile Puzzle
+
+---> Ye idea kaafi strong hai, especially India market ke liye agar:
+    Offline play ho
+    AI bots ho
+    Pass-and-play ho
+    Lightweight app ho
+    Ads + premium model ho
+    Recommended App Structure
+    Main App Sections
+    Classic Indian Games
+    Strategy Board Games
+    Card Games
+    Puzzle & Casual
+    Multiplayer / Pass & Play
+    Offline AI Mode
+
+---> Game Categories
+A. Indian Traditional Games
+    Ludo
+    Carrom
+    Snake & Ladder
+    Sholo Guti
+B. Card Games
+    Teen Patti
+    Poker
+    Rummy
+C. Strategy Games
+    Chess
+    Checkers
+    Carcassonne style
+    Ticket to Ride style
